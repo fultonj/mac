@@ -8,7 +8,7 @@ I also use a Mac sometimes and document its configuration in this
 repo. Unfortunately, there is some overlap in my tmux configuration.
 
 I use the following to make my mac feel feel more like
-[my fedora configuration](https://github.com/fultonj/tools/blob/main/fedora.dm)
+[my fedora configuration](https://github.com/fultonj/tools/blob/main/fedora.md)
 
 - [ghostty](https://ghostty.org/docs/about): terminal
 - [karabiner-elements](https://karabiner-elements.pqrs.org): keyboard customizer
