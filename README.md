@@ -21,3 +21,4 @@ I keep the dot files for some of the above in this repo.
 - [ghostty](ghostty)
 - [karabiner-elements](karabiner)
 - [tmux](tmux) - derivative work of [tools/tmux](https://github.com/fultonj/tools/blob/main/tmux.md)
+- [opencode](opencode)

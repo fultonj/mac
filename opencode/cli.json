@@ -1,0 +1,25 @@
+{
+  "session": {
+    "sidebar": "hide",
+    "thinking": "show"
+  },
+  "keybinds": {
+    "command.palette.show": "alt+p"
+  },
+  "theme": {
+    "mode": "system",
+    "name": "opencode"
+  },
+  "tabs": {
+    "mode": "on",
+    "layout": "horizontal",
+    "indicators": "status"
+  },
+  "highlights": false,
+  "prompt": {
+    "paste": "full"
+  },
+  "terminal": {
+    "copy": "select"
+  }
+}
